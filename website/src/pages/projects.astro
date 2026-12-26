@@ -8,7 +8,7 @@ const projects = loadProjects();
 ---
 
 <Base
-  title="Projects — Josué Malla"
+  title="Projects — Josue Malla"
   description="Projects in computer vision, edge AI, remote sensing, IoT and full-stack development."
 >
   <section class="section">
@@ -16,9 +16,8 @@ const projects = loadProjects();
       <p class="mono breadcrumb"><a href="/" aria-label="Home">~</a> / projects</p>
       <SectionHead num="02" title="All projects" as="h1" />
       <p class="intro">
-        Sourced from <code class="mono">data/projects.yaml</code> — the same
-        file that feeds my
-        <a href="https://github.com/jossuema/jossuema" rel="noopener">knowledge base</a>.
+        Research code, edge AI, remote sensing, IoT and full-stack work. More
+        on <a href="https://github.com/jossuema" rel="noopener">GitHub</a>.
       </p>
       <div class="projects-grid">
         {projects.map((project) => <ProjectCard project={project} />)}

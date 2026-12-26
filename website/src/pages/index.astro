@@ -37,6 +37,7 @@ const featured = projects.filter((p) => p.featured);
         <div class="hero-actions">
           <a class="btn primary" href="/cv.pdf">download cv</a>
           <a class="btn" href={profile.github} rel="noopener">github ↗</a>
+          <a class="btn" href={profile.linkedin} rel="noopener">linkedin ↗</a>
           <a class="btn" href={`mailto:${profile.email}`}>email</a>
         </div>
       </div>
@@ -50,14 +51,15 @@ const featured = projects.filter((p) => p.featured);
         </div>
         <pre class="mono terminal-body"><code><span class="c"># who</span>
 <span class="k">name</span>: josue_malla
-<span class="k">role</span>: ml_engineer <span class="c"># @larvia</span>
+<span class="k">role</span>: ml_cv <span class="c"># @larvia</span>
 <span class="k">focus</span>:
   - computer_vision
   - edge_ai
-  - remote_sensing
+  - model_adaptation
 <span class="k">research</span>:
+  - evaluation_bias
   - lidar_tree_detection
-  - electrochemical_sensors
+  - vlm_geometry
 <span class="k">base</span>: machala_ec <span class="c"># -3.26, -79.96</span>
 <span class="k">langs</span>: [es, en, pt]
 <span class="k">status</span>: <span class="v">open_to_collaborate</span></code></pre>
@@ -247,6 +249,7 @@ const featured = projects.filter((p) => p.featured);
         <div class="hero-actions">
           <a class="btn primary" href={`mailto:${profile.email}`}>{profile.email}</a>
           <a class="btn" href={profile.github} rel="noopener">github/{profile.handle} ↗</a>
+          <a class="btn" href={profile.linkedin} rel="noopener">linkedin ↗</a>
         </div>
       </div>
     </div>

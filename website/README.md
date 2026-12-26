@@ -3,7 +3,7 @@
 Personal portfolio, built with [Astro](https://astro.build). Project cards
 are rendered from [`../data/projects.yaml`](../data/projects.yaml); the rest
 of the content lives in [`src/content/profile.ts`](src/content/profile.ts)
-and is distilled from [`../knowledge/`](../knowledge/).
+and follows the public CV.
 
 ```bash
 npm install

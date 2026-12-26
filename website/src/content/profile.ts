@@ -26,8 +26,9 @@ export const profile = {
       'evaluation can hide a pipeline’s error when the reference uses the ' +
       'same kind of estimator as the method. My thesis compares pretrained ' +
       '3-D networks with tuned classical methods for individual tree ' +
-      'detection in airborne LiDAR, and it is now a letter in preparation ' +
-      'for IEEE GRSL. Before that, I was a research intern at CNPEM in ' +
+      'detection in airborne LiDAR. The full study is submitted to ' +
+      'Geomatics, and a letter on point density is in preparation for IEEE ' +
+      'GRSL. Before that, I was a research intern at CNPEM in ' +
       'Brazil, working on machine learning for ultra-dense electrochemical ' +
       'sensors.',
   ],
@@ -106,13 +107,24 @@ export const research = [
     linkLabel: 'Code',
   },
   {
-    title: 'Individual tree detection in airborne LiDAR (thesis)',
+    title: 'Cross-domain evaluation of pretrained 3-D tree detectors',
+    venue: 'Geomatics (MDPI) · submitted',
+    description:
+      'Three public pretrained 3-D networks against tuned classical methods ' +
+      'on 22 alpine airborne LiDAR plots and 1,437 field-measured stems, with ' +
+      'a chance floor for the matching rule and a comparison of the ' +
+      'evaluation rules used in earlier studies. With INRAE (France) and ' +
+      'Fondazione Edmund Mach (Italy).',
+    link: 'https://github.com/jossuema/pretrained-tree-detectors-als',
+    linkLabel: 'Code',
+  },
+  {
+    title: 'Point density and tree detection in airborne LiDAR',
     venue: 'IEEE GRSL · letter in preparation',
     description:
-      'Three public pretrained 3-D networks and two tuned classical methods ' +
-      'scored on 22 alpine plots against field inventory, plus a thinning ' +
-      'experiment that changes point density while site, sensor and stand ' +
-      'stay fixed.',
+      'A thinning experiment that changes point density while site, sensor ' +
+      'and stand stay fixed, to separate the effect of density from domain ' +
+      'shift for the same pretrained networks and classical methods.',
     link: 'https://github.com/jossuema/treelearn-density-transfer',
     linkLabel: 'Code',
   },

@@ -9,15 +9,11 @@ projects:
       Intelligent access-control system for UTMACH classrooms. End to end:
       ESP32 (NimBLE) firmware, native Android and iOS apps with on-device
       face recognition (ML Kit + TFLite) and biometric authentication, and a
-      FastAPI REST backend.
+      FastAPI REST backend. The code is private.
     year: "2024–2025"
     area: IoT · Edge AI
     stack: [Kotlin, SwiftUI, C++, FastAPI, TFLite]
-    links:
-      android: https://github.com/jossuema/sisca-mobile
-      ios: https://github.com/jossuema/sisca-mobile-ios
-      firmware: https://github.com/jossuema/sisca-esp-platformIO
-      api: https://github.com/jossuema/API-SISCA
+    links: {}
     featured: true
 
   - id: aqualens

@@ -16,7 +16,7 @@ IT Engineering student at UTMACH · ML/CV at **LarvIA** · Machala, Ecuador 🇪
 
 - 🦐 At **LarvIA** I train and deploy instance segmentation models that count and measure shrimp in smartphone photos, small enough to run on a phone's CPU.
 - 🔬 My paper on **incorporation bias** shows that a segmentation pipeline's evaluation can hide its own error when the reference uses the same kind of estimator as the method. Oral and poster at the **LatinX in AI workshop** at NeurIPS 2026 ([foliar-fem](https://github.com/jossuema/foliar-fem)).
-- 🌲 My thesis compares pretrained 3-D networks with tuned classical methods for **individual tree detection in airborne LiDAR**, on 22 alpine plots against field inventory. Letter in preparation for *IEEE GRSL* ([treelearn-density-transfer](https://github.com/jossuema/treelearn-density-transfer)).
+- 🌲 My thesis compares pretrained 3-D networks with tuned classical methods for **individual tree detection in airborne LiDAR**, on 22 alpine plots against field inventory. The full study is submitted to *Geomatics* ([pretrained-tree-detectors-als](https://github.com/jossuema/pretrained-tree-detectors-als)), and a letter on point density is in preparation for *IEEE GRSL* ([treelearn-density-transfer](https://github.com/jossuema/treelearn-density-transfer)).
 - 🥁 Poster at **LAMIR 2026** on microtiming in candombe and samba drumming ([lamir26-microtiming](https://github.com/jossuema/lamir26-microtiming)).
 - 🌐 More about me at [jossuema.tech](https://jossuema.tech).
 
@@ -27,7 +27,7 @@ IT Engineering student at UTMACH · ML/CV at **LarvIA** · Machala, Ecuador 🇪
 | [foliar-fem](https://github.com/jossuema/foliar-fem) | From 2-D segmentation masks to agronomic parameters on a banana leaf, and how a shared estimator hides perimeter error in the evaluation. Code for my LatinX in AI workshop paper (NeurIPS 2026) | Python · NumPy · SciPy · Shapely |
 | [treelearn-density-transfer](https://github.com/jossuema/treelearn-density-transfer) | Pretrained 3-D networks vs. tuned classical methods for individual tree detection in airborne LiDAR, with a controlled point-density thinning experiment | Python · laspy · Modal |
 | [lamir26-microtiming](https://github.com/jossuema/lamir26-microtiming) | Is microtiming a genre fingerprint? Timing discriminability in candombe and samba drumming (LAMIR 2026) | Python |
-| SISCA ([Android](https://github.com/jossuema/sisca-mobile) · [iOS](https://github.com/jossuema/sisca-mobile-ios) · [Firmware](https://github.com/jossuema/sisca-esp-platformIO) · [API](https://github.com/jossuema/API-SISCA)) | BLE access control for UTMACH classrooms: ESP32 (NimBLE) firmware, native apps with on-device face recognition (ML Kit + TFLite), FastAPI backend | Kotlin · SwiftUI · C++ · FastAPI |
+| SISCA (code private) | BLE access control for UTMACH classrooms: ESP32 (NimBLE) firmware, native apps with on-device face recognition (ML Kit + TFLite), FastAPI backend | Kotlin · SwiftUI · C++ · FastAPI |
 | [AquaLens AI](https://github.com/jossuema/aqualens) | Counts fish in long underwater videos with fast OpenCV screening followed by YOLO segmentation on the best frames | Python · OpenCV · YOLO |
 | [YOLO + SAHI](https://github.com/jossuema/yolo-sahi-flisol2026) | FLISOL 2026 talk and demo: small-object detection in aerial imagery, evaluated on VisDrone | Python · YOLO · SAHI |
 
